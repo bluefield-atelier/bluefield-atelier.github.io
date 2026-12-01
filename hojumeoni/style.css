@@ -262,8 +262,25 @@ body {
 
 /* Hero Section */
 .hero-section {
-  padding: 50px 0 30px;
+  padding: 36px 0 30px;
   text-align: center;
+}
+
+.hero-feature-banner {
+  width: 100%;
+  max-width: 920px;
+  margin: 0 auto 32px;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-glass);
+  box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.65);
+  background: #0f172a;
+}
+
+.hero-feature-img {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 .hero-badge {
@@ -1222,7 +1239,8 @@ textarea.form-control {
 }
 
 @media (max-width: 860px) {
-  .hero-section { padding: 36px 0 24px; }
+  .hero-section { padding: 24px 0 24px; }
+  .hero-feature-banner { border-radius: 14px; margin: 0 auto 22px; }
   .hero-title { font-size: 1.85rem; line-height: 1.3; }
   .hero-subtitle { font-size: 0.95rem; margin-bottom: 24px; }
   .hero-actions { margin-bottom: 28px; }
