@@ -5,7 +5,7 @@
                 <div class="privacy-meta">
                     <span class="privacy-meta-badge">Hojumeoni</span>
                     <span class="privacy-meta-badge">BlueField Atelier</span>
-                    <span>Effective Date: September 20, 2026 (Last Updated: December 13, 2026)</span>
+                    <span>Effective Date: September 20, 2026 (Last Updated: December 26, 2026)</span>
                 </div>
             </div>
 
@@ -73,8 +73,11 @@
                 <h2>6. Google Drive Synchronization & Scope Disclosure</h2>
                 <p>If you choose to enable the optional Google Drive backup feature, the App uses the Google Drive API to backup and restore your data.</p>
                 <div class="highlight-box">
-                    📁 <strong>Scope Used: <code>https://www.googleapis.com/auth/drive.appdata</code></strong><br>
-                    Hojumeoni requests only the <code>drive.appdata</code> scope (Application Data Folder). This grants access strictly to the App's own hidden configuration and backup folder. <strong>The App CANNOT see, access, or modify any other files or folders in your Google Drive.</strong>
+                    📁 <strong>Scopes Used:</strong>
+                    <ul style="margin: 8px 0 0 18px;">
+                        <li><code>https://www.googleapis.com/auth/drive.appdata</code>: Used strictly to store and synchronize backup data in the hidden Application Data Folder dedicated to Hojumeoni.</li>
+                        <li><code>https://www.googleapis.com/auth/drive.file</code>: Grants access only to files directly created by the App or explicitly selected by you. <strong>The App NEVER reads, accesses, or modifies any other general files or folders in your Google Drive.</strong></li>
+                    </ul>
                 </div>
                 <ul>
                     <li><strong>Synchronized Data:</strong> Content metadata, tags, notes, app settings, and selected backup files.</li>
@@ -85,6 +88,7 @@
             <section class="policy-section">
                 <h2>7. Google Account Authentication</h2>
                 <p>Google OAuth authentication is used strictly for Drive API access token authorization. We do not collect, view, or store your Google account password.</p>
+                <p>In addition, to register promotional codes and automatically restore entitlements when reinstalling or switching devices, the App may use a unique user identifier (UID) issued via <strong>Firebase Authentication (linked with your Google account)</strong>.</p>
             </section>
 
             <section class="policy-section">
@@ -119,6 +123,7 @@
                     <li><strong>Google Analytics for Firebase:</strong> Anonymized app usage and stability analytics (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy &amp; Security</a>)</li>
                     <li><strong>Google User Messaging Platform (UMP):</strong> Privacy consent management</li>
                     <li><strong>Google Drive API:</strong> Optional user-driven backup (<a href="https://developers.google.com/drive/api/guides/api-specific-auth" target="_blank" rel="noopener">Google API Services Policy</a>)</li>
+                    <li><strong>Firebase Authentication &amp; Cloud Firestore:</strong> Promotional code verification (SHA-256 hash comparison) and storage/automatic restoration of user entitlement status (<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy &amp; Security</a>)</li>
                 </ul>
             </section>
 
@@ -128,6 +133,7 @@
                     <li><strong>Item Deletion:</strong> You can delete any saved item individually or empty the Trash at any time.</li>
                     <li><strong>App Uninstall:</strong> Uninstalling the App immediately purges all local sandbox data according to Android OS standards.</li>
                     <li><strong>Google Drive App Data:</strong> You can manage and delete the App's backup data directly from your Google Account settings (Manage Connected Apps).</li>
+                    <li><strong>Promotional Entitlement Records Deletion:</strong> If you wish to delete the Firebase UID and promotional entitlement activation records stored for promo code redemption, please request deletion via the contact email below and we will remove them promptly.</li>
                 </ul>
             </section>
 
